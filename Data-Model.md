@@ -2,4 +2,4 @@
 
 This page describes the data model - or architecture - of this RPG.
 
-[[https://github.com/msprosser/rpg/wiki/inventory/wiki/RPG.png|alt=rpg]]
+[[https://github.com/msprosser/rpg/blob/inventory/wiki/RPG.png|alt=rpg]]
